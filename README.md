@@ -1,5 +1,5 @@
 
-# ¡Hola! Soy Enmanuel Piñero Linares 👋
+# ¡Hola! Soy Enmanuel Piñero 👋
 
 **Ingeniero Informático** apasionado por la tecnología y con un fuerte enfoque en el **desarrollo web**, especialmente en el área de **Backend**. Busco construir soluciones eficientes y escalables. Con un creciente interés  por el **Machine Learning** y la integración de inteligencia en el software moderno.
 
