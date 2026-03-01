@@ -1,8 +1,7 @@
-## Hi there 👋
 
-<!--# ¡Hola! Soy Enmanuel Piñero Linares 👋
+# ¡Hola! Soy Enmanuel Piñero Linares 👋
 
-**Ingeniero Informático** apasionado por la tecnología y con un fuerte enfoque en el **desarrollo web**, especialmente en el área de **Backend**. Me dedico a construir soluciones eficientes y escalables. Con un interés creciente por el **Machine Learning** y la integración de inteligencia en el software moderno.
+**Ingeniero Informático** apasionado por la tecnología y con un fuerte enfoque en el **desarrollo web**, especialmente en el área de **Backend**. Busco construir soluciones eficientes y escalables. Con un creciente interés  por el **Machine Learning** y la integración de inteligencia en el software moderno.
 
 ---
 
@@ -26,5 +25,4 @@
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
 
-
--->
+---
